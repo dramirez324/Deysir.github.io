@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deysi Ramirez | Student Portfolio</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7f7f0;
+            color: #303b32;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #344b3c;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c4d5b8;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 8%;
+            background-color: #e6ebdf;
+            text-align: center;
+        }
+
+        .hero .intro {
+            color: #71836e;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(42px, 7vw, 68px);
+            color: #344b3c;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 17px;
+            color: #59665a;
+        }
+
+        .hero .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 28px;
+            background-color: #526d56;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .hero .button:hover {
+            background-color: #344b3c;
+        }
+
+        /* Main Sections */
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 30px;
+        }
+
+        section {
+            margin-bottom: 85px;
+        }
+
+        .section-label {
+            color: #829477;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            color: #344b3c;
+            margin-bottom: 25px;
+        }
+
+        /* Final Project */
+        .final-project {
+            background-color: #e6ebdf;
+            border-radius: 12px;
+            padding: 40px;
+            border-left: 5px solid #829477;
+        }
+
+        .final-project h3 {
+            font-family: Georgia, serif;
+            font-size: 27px;
+            margin-bottom: 12px;
+            color: #344b3c;
+        }
+
+        .final-project p {
+            color: #59665a;
+        }
+
+        /* Weekly Work */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e5dc;
+            border-radius: 10px;
+            padding: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(52, 75, 60, 0.10);
+        }
+
+        .project-number {
+            color: #829477;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .project-card h3 {
+            font-family: Georgia, serif;
+            font-size: 22px;
+            color: #344b3c;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: #657066;
+            margin-bottom: 22px;
+        }
+
+        .project-link {
+            color: #526d56;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 1px solid #829477;
+            padding-bottom: 3px;
+            font-size: 14px;
+        }
+
+        .project-link:hover {
+            color: #344b3c;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #344b3c;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 13px;
+        }
+
+        footer p {
+            color: #d3ddcf;
+        }
+
+        /* Mobile Styling */
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 75px 20px;
+            }
+
+            main {
+                padding: 50px 20px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+
+            .final-project {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">DR.</div>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#final-project">Final Project</a>
+            <a href="#weekly-work">Weekly Work</a>
+        </nav>
+    </header>
+
+    <!-- Introduction -->
+    <section class="hero" id="about">
+        <p class="intro">Student Portfolio</p>
+
+        <h1>Deysi Ramirez</h1>
+
+        <p>
+            Hello! My name is Deysi Ramirez, and I am currently
+            a first-year student at the University of California,
+            Riverside, majoring in Biology. After earning my
+            Bachelor of Science in Biology in four years, I plan
+            to pursue a career in optometry. This portfolio
+            showcases my projects, creativity, and the skills
+            I have developed throughout the course.
+        </p>
+
+        <a href="#weekly-work" class="button">Explore My Work</a>
+    </section>
+
+    <main>
+
+        <!-- Final Project -->
+        <section id="final-project">
+            <p class="section-label">Featured Work</p>
+            <h2>Final Project</h2>
+
+            <div class="final-project">
+                <h3>Gingerbread House</h3>
+                <p>
+                    My final project is a gingerbread house design
+                    created as part of my fabrication and media
+                    design coursework. This project brings together
+                    the skills and techniques I have learned
+                    throughout the semester.
+                </p>
+            </div>
+        </section>
+
+        <!-- Weekly Work -->
+        <section id="weekly-work">
+            <p class="section-label">Course Projects</p>
+            <h2>Weekly Work</h2>
+
+            <div class="project-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <p class="project-number">Week 01</p>
+
+                    <h3>Ladybug Engraving/Cutout</h3>
+
+                    <p>
+                        During week one, I learned how to use
+                        Inkscape to import a ladybug image to
+                        later engrave with details and cut out
+                        the shape.
+                    </p>
+
+                    <a
+                        href="https://drive.google.com/file/d/1aLzFJTRUjyaUmX6Cr2cQDPr6MMQ1SIbO/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View Project →
+                    </a>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <p class="project-number">Week 03</p>
+
+                    <h3>3D Printed Jellycat Plant Pot</h3>
+
+                    <p>
+                        After learning how to use Autodesk Fusion
+                        in week three, I decided to build a plant
+                        pot using a Jellycat marshmallow plush
+                        as my inspiration.
+                    </p>
+
+                    <a
+                        href="https://drive.google.com/file/d/11Imci2k8k1gydrXmUft6sO76uR_uHvrV/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View Project →
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Deysi Ramirez | Student Portfolio</p>
+        <p>University of California, Riverside</p>
+    </footer>
+
+</body>
+</html>
